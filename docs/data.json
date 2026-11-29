@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T18:43:55.195Z",
+ "generated": "2026-11-29T19:50:18.707Z",
  "sources": {
   "elSchedule": "https://www.jegkorongszovetseg.hu/ersteliga/mentrend",
   "elStandings": "https://www.jegkorongszovetseg.hu/ersteliga/tabella",
@@ -7,8 +7,8 @@
   "frhgChamp": "https://icehockey.ro/championship/49",
   "frhgSchedule": "https://icehockey.ro/schedule?sort1=game_date&sort2=game_time&order=asc&perPage=96&page=1"
  },
- "elUpdated": "2026-11-29T18:42:22.307Z",
- "elStandingsUpdated": "2026-11-29T18:43:21.615Z",
+ "elUpdated": "2026-11-29T19:48:56.092Z",
+ "elStandingsUpdated": "2026-11-29T19:49:38.130Z",
  "config": {
   "ntfyTopic": "merkozesek-sccs-2a0ed3ecadd2"
  },
@@ -1062,14 +1062,14 @@
     "pos": 3,
     "team": "DVTK Jegesmedvék",
     "sc": false,
-    "gp": 19,
+    "gp": 20,
     "w": 11,
     "otw": 2,
-    "otl": 2,
+    "otl": 3,
     "l": 4,
-    "gf": 69,
-    "ga": 53,
-    "pts": 39
+    "gf": 72,
+    "ga": 57,
+    "pts": 40
    },
    {
     "pos": 4,
@@ -1101,14 +1101,14 @@
     "pos": 6,
     "team": "Gyergyói Hoki Klub",
     "sc": false,
-    "gp": 19,
+    "gp": 20,
     "w": 9,
     "otw": 2,
-    "otl": 2,
+    "otl": 3,
     "l": 6,
-    "gf": 58,
-    "ga": 42,
-    "pts": 33
+    "gf": 64,
+    "ga": 49,
+    "pts": 34
    },
    {
     "pos": 7,
@@ -1127,27 +1127,27 @@
     "pos": 8,
     "team": "Háromszéki Ágyúsok",
     "sc": false,
-    "gp": 17,
+    "gp": 18,
     "w": 4,
-    "otw": 2,
+    "otw": 3,
     "otl": 0,
     "l": 11,
-    "gf": 46,
-    "ga": 65,
-    "pts": 16
+    "gf": 50,
+    "ga": 68,
+    "pts": 18
    },
    {
     "pos": 9,
     "team": "FEHA19",
     "sc": false,
-    "gp": 20,
+    "gp": 21,
     "w": 1,
-    "otw": 1,
+    "otw": 2,
     "otl": 2,
     "l": 16,
-    "gf": 39,
-    "ga": 85,
-    "pts": 7
+    "gf": 46,
+    "ga": 91,
+    "pts": 9
    },
    {
     "pos": 10,
