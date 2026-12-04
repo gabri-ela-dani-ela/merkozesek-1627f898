@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T11:12:30.398Z",
+ "generated": "2026-12-04T19:52:10.115Z",
  "sources": {
   "elSchedule": "https://www.jegkorongszovetseg.hu/ersteliga/mentrend",
   "elStandings": "https://www.jegkorongszovetseg.hu/ersteliga/tabella",
@@ -7,8 +7,8 @@
   "frhgChamp": "https://icehockey.ro/championship/49",
   "frhgSchedule": "https://icehockey.ro/schedule?sort1=game_date&sort2=game_time&order=asc&perPage=96&page=1"
  },
- "elUpdated": "2026-12-04T11:11:45.233Z",
- "elStandingsUpdated": "2026-12-04T11:09:09.192Z",
+ "elUpdated": "2026-12-04T19:51:21.669Z",
+ "elStandingsUpdated": "2026-12-04T19:49:51.477Z",
  "config": {
   "ntfyTopic": "merkozesek-sccs-2a0ed3ecadd2"
  },
@@ -744,7 +744,13 @@
    "country": "RO",
    "localTime": "18:30",
    "roTime": "18:30",
-   "result": null,
+   "result": {
+    "h": 3,
+    "a": 0,
+    "ot": false,
+    "so": false,
+    "outcome": "W"
+   },
    "flags": [
     {
      "c": "notInText"
@@ -1036,14 +1042,14 @@
     "pos": 1,
     "team": "Corona Brasov",
     "sc": false,
-    "gp": 19,
-    "w": 13,
+    "gp": 20,
+    "w": 14,
     "otw": 3,
     "otl": 2,
     "l": 1,
-    "gf": 86,
-    "ga": 50,
-    "pts": 47
+    "gf": 90,
+    "ga": 51,
+    "pts": 50
    },
    {
     "pos": 2,
@@ -1073,6 +1079,19 @@
    },
    {
     "pos": 4,
+    "team": "Sport Club Csíkszereda",
+    "sc": true,
+    "gp": 22,
+    "w": 10,
+    "otw": 3,
+    "otl": 3,
+    "l": 6,
+    "gf": 70,
+    "ga": 57,
+    "pts": 39
+   },
+   {
+    "pos": 5,
     "team": "Budapest Jégkorong Akadémia HC",
     "sc": false,
     "gp": 21,
@@ -1085,56 +1104,43 @@
     "pts": 37
    },
    {
-    "pos": 5,
-    "team": "Sport Club Csíkszereda",
-    "sc": true,
-    "gp": 21,
-    "w": 9,
-    "otw": 3,
-    "otl": 3,
-    "l": 6,
-    "gf": 67,
-    "ga": 57,
-    "pts": 36
-   },
-   {
     "pos": 6,
     "team": "Gyergyói Hoki Klub",
     "sc": false,
-    "gp": 20,
+    "gp": 21,
     "w": 9,
     "otw": 2,
     "otl": 3,
-    "l": 6,
+    "l": 7,
     "gf": 64,
-    "ga": 49,
+    "ga": 52,
     "pts": 34
    },
    {
     "pos": 7,
     "team": "UTE",
     "sc": false,
-    "gp": 18,
+    "gp": 19,
     "w": 10,
     "otw": 1,
     "otl": 0,
-    "l": 7,
-    "gf": 73,
-    "ga": 49,
+    "l": 8,
+    "gf": 74,
+    "ga": 53,
     "pts": 32
    },
    {
     "pos": 8,
     "team": "Háromszéki Ágyúsok",
     "sc": false,
-    "gp": 18,
+    "gp": 19,
     "w": 4,
     "otw": 3,
-    "otl": 0,
+    "otl": 1,
     "l": 11,
-    "gf": 50,
-    "ga": 68,
-    "pts": 18
+    "gf": 53,
+    "ga": 72,
+    "pts": 19
    },
    {
     "pos": 9,
@@ -1153,14 +1159,14 @@
     "pos": 10,
     "team": "Dunaújvárosi Acélbikák",
     "sc": false,
-    "gp": 21,
+    "gp": 22,
     "w": 0,
-    "otw": 0,
+    "otw": 1,
     "otl": 3,
     "l": 18,
-    "gf": 26,
-    "ga": 109,
-    "pts": 3
+    "gf": 30,
+    "ga": 112,
+    "pts": 5
    }
   ],
   "CN": [
@@ -1179,19 +1185,32 @@
    },
    {
     "pos": 2,
-    "team": "ACSH Gheorgheni",
-    "sc": false,
-    "gp": 12,
+    "team": "SC Miercurea Ciuc",
+    "sc": true,
+    "gp": 13,
     "w": 8,
-    "otw": 2,
-    "otl": 0,
+    "otw": 1,
+    "otl": 2,
     "l": 2,
-    "gf": 54,
-    "ga": 22,
+    "gf": 80,
+    "ga": 21,
     "pts": 28
    },
    {
     "pos": 3,
+    "team": "ACSH Gheorgheni",
+    "sc": false,
+    "gp": 13,
+    "w": 8,
+    "otw": 2,
+    "otl": 0,
+    "l": 3,
+    "gf": 54,
+    "ga": 25,
+    "pts": 28
+   },
+   {
+    "pos": 4,
     "team": "ACSHC Fenestela 68",
     "sc": false,
     "gp": 14,
@@ -1202,19 +1221,6 @@
     "gf": 91,
     "ga": 47,
     "pts": 26
-   },
-   {
-    "pos": 4,
-    "team": "SC Miercurea Ciuc",
-    "sc": true,
-    "gp": 12,
-    "w": 7,
-    "otw": 1,
-    "otl": 2,
-    "l": 2,
-    "gf": 77,
-    "ga": 21,
-    "pts": 25
    },
    {
     "pos": 5,
