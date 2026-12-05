@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T11:02:57.952Z",
+ "generated": "2026-12-05T19:28:20.659Z",
  "sources": {
   "elSchedule": "https://www.jegkorongszovetseg.hu/ersteliga/mentrend",
   "elStandings": "https://www.jegkorongszovetseg.hu/ersteliga/tabella",
@@ -7,8 +7,8 @@
   "frhgChamp": "https://icehockey.ro/championship/49",
   "frhgSchedule": "https://icehockey.ro/schedule?sort1=game_date&sort2=game_time&order=asc&perPage=96&page=1"
  },
- "elUpdated": "2026-12-05T11:01:42.896Z",
- "elStandingsUpdated": "2026-12-05T10:58:09.665Z",
+ "elUpdated": "2026-12-05T19:26:42.769Z",
+ "elStandingsUpdated": "2026-12-05T19:24:31.798Z",
  "config": {
   "ntfyTopic": "merkozesek-sccs-2a0ed3ecadd2"
  },
@@ -1252,26 +1252,26 @@
     "pos": 7,
     "team": "ACS Sapientia U23",
     "sc": false,
-    "gp": 13,
-    "w": 3,
+    "gp": 14,
+    "w": 4,
     "otw": 0,
     "otl": 0,
     "l": 10,
-    "gf": 46,
-    "ga": 59,
-    "pts": 9
+    "gf": 66,
+    "ga": 60,
+    "pts": 12
    },
    {
     "pos": 8,
     "team": "Sportul Studentesc",
     "sc": false,
-    "gp": 12,
+    "gp": 13,
     "w": 0,
     "otw": 0,
     "otl": 0,
-    "l": 12,
-    "gf": 10,
-    "ga": 199,
+    "l": 13,
+    "gf": 11,
+    "ga": 219,
     "pts": 0
    }
   ]
