@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T09:17:43.255Z",
+ "generated": "2026-12-06T18:07:14.162Z",
  "sources": {
   "elSchedule": "https://www.jegkorongszovetseg.hu/ersteliga/mentrend",
   "elStandings": "https://www.jegkorongszovetseg.hu/ersteliga/tabella",
@@ -7,8 +7,8 @@
   "frhgChamp": "https://icehockey.ro/championship/49",
   "frhgSchedule": "https://icehockey.ro/schedule?sort1=game_date&sort2=game_time&order=asc&perPage=96&page=1"
  },
- "elUpdated": "2026-12-06T09:16:51.918Z",
- "elStandingsUpdated": "2026-12-06T09:14:49.555Z",
+ "elUpdated": "2026-12-06T18:05:53.856Z",
+ "elStandingsUpdated": "2026-12-06T18:05:49.682Z",
  "config": {
   "ntfyTopic": "merkozesek-sccs-2a0ed3ecadd2"
  },
@@ -772,7 +772,13 @@
    "country": "RO",
    "localTime": "17:30",
    "roTime": "17:30",
-   "result": null,
+   "result": {
+    "h": 0,
+    "a": 2,
+    "ot": false,
+    "so": false,
+    "outcome": "W"
+   },
    "flags": [
     {
      "c": "notInText"
@@ -1187,27 +1193,27 @@
     "pos": 2,
     "team": "SC Miercurea Ciuc",
     "sc": true,
-    "gp": 13,
-    "w": 8,
+    "gp": 14,
+    "w": 9,
     "otw": 1,
     "otl": 2,
     "l": 2,
-    "gf": 80,
+    "gf": 82,
     "ga": 21,
-    "pts": 28
+    "pts": 31
    },
    {
     "pos": 3,
     "team": "ACSH Gheorgheni",
     "sc": false,
-    "gp": 13,
-    "w": 8,
+    "gp": 14,
+    "w": 9,
     "otw": 2,
     "otl": 0,
     "l": 3,
-    "gf": 54,
-    "ga": 25,
-    "pts": 28
+    "gf": 81,
+    "ga": 27,
+    "pts": 31
    },
    {
     "pos": 4,
@@ -1239,13 +1245,13 @@
     "pos": 6,
     "team": "CSM Galati",
     "sc": false,
-    "gp": 13,
+    "gp": 14,
     "w": 5,
     "otw": 0,
     "otl": 0,
-    "l": 8,
+    "l": 9,
     "gf": 49,
-    "ga": 43,
+    "ga": 45,
     "pts": 15
    },
    {
@@ -1265,13 +1271,13 @@
     "pos": 8,
     "team": "Sportul Studentesc",
     "sc": false,
-    "gp": 13,
+    "gp": 14,
     "w": 0,
     "otw": 0,
     "otl": 0,
-    "l": 13,
-    "gf": 11,
-    "ga": 219,
+    "l": 14,
+    "gf": 13,
+    "ga": 246,
     "pts": 0
    }
   ]
