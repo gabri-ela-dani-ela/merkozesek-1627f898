@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T18:07:14.162Z",
+ "generated": "2026-12-07T09:33:30.188Z",
  "sources": {
   "elSchedule": "https://www.jegkorongszovetseg.hu/ersteliga/mentrend",
   "elStandings": "https://www.jegkorongszovetseg.hu/ersteliga/tabella",
@@ -7,8 +7,8 @@
   "frhgChamp": "https://icehockey.ro/championship/49",
   "frhgSchedule": "https://icehockey.ro/schedule?sort1=game_date&sort2=game_time&order=asc&perPage=96&page=1"
  },
- "elUpdated": "2026-12-06T18:05:53.856Z",
- "elStandingsUpdated": "2026-12-06T18:05:49.682Z",
+ "elUpdated": "2026-12-07T09:32:47.101Z",
+ "elStandingsUpdated": "2026-12-07T09:30:52.303Z",
  "config": {
   "ntfyTopic": "merkozesek-sccs-2a0ed3ecadd2"
  },
@@ -1059,29 +1059,29 @@
    },
    {
     "pos": 2,
-    "team": "DVTK Jegesmedvék",
-    "sc": false,
-    "gp": 21,
-    "w": 12,
-    "otw": 2,
-    "otl": 3,
-    "l": 4,
-    "gf": 78,
-    "ga": 58,
-    "pts": 43
-   },
-   {
-    "pos": 3,
     "team": "DEAC",
     "sc": false,
-    "gp": 21,
-    "w": 13,
+    "gp": 22,
+    "w": 14,
     "otw": 0,
     "otl": 3,
     "l": 5,
-    "gf": 82,
-    "ga": 55,
-    "pts": 42
+    "gf": 85,
+    "ga": 56,
+    "pts": 45
+   },
+   {
+    "pos": 3,
+    "team": "DVTK Jegesmedvék",
+    "sc": false,
+    "gp": 22,
+    "w": 12,
+    "otw": 2,
+    "otl": 3,
+    "l": 5,
+    "gf": 80,
+    "ga": 64,
+    "pts": 43
    },
    {
     "pos": 4,
@@ -1126,27 +1126,27 @@
     "pos": 7,
     "team": "UTE",
     "sc": false,
-    "gp": 19,
+    "gp": 20,
     "w": 10,
     "otw": 1,
     "otl": 0,
-    "l": 8,
-    "gf": 74,
-    "ga": 53,
+    "l": 9,
+    "gf": 75,
+    "ga": 56,
     "pts": 32
    },
    {
     "pos": 8,
     "team": "Háromszéki Ágyúsok",
     "sc": false,
-    "gp": 19,
-    "w": 4,
+    "gp": 20,
+    "w": 5,
     "otw": 3,
     "otl": 1,
     "l": 11,
-    "gf": 53,
-    "ga": 72,
-    "pts": 19
+    "gf": 59,
+    "ga": 74,
+    "pts": 22
    },
    {
     "pos": 9,
@@ -1180,13 +1180,13 @@
     "pos": 1,
     "team": "CSM Corona Brasov",
     "sc": false,
-    "gp": 13,
+    "gp": 14,
     "w": 10,
     "otw": 1,
     "otl": 2,
-    "l": 0,
+    "l": 1,
     "gf": 65,
-    "ga": 17,
+    "ga": 22,
     "pts": 34
    },
    {
@@ -1232,14 +1232,14 @@
     "pos": 5,
     "team": "CSA Steaua Bucuresti",
     "sc": false,
-    "gp": 13,
-    "w": 5,
+    "gp": 14,
+    "w": 6,
     "otw": 0,
     "otl": 1,
     "l": 7,
-    "gf": 68,
+    "gf": 73,
     "ga": 52,
-    "pts": 16
+    "pts": 19
    },
    {
     "pos": 6,
