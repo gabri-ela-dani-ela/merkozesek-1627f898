@@ -1,11 +1,10 @@
 {
- "at": "2026-12-09T06:59:59.322Z",
+ "at": "2026-12-10T10:41:38.906Z",
  "changes": [
-  "ÚJ: 2026-12-15 18:30 RO SC – ACSHC Fenestela 68 [RO]",
-  "ÚJ: 2027-01-04 00:00 RO SC – CSM Corona Brașov [RO]",
-  "ÚJ: 2027-01-14 00:00 RO ACSH Gheorgheni – SC [RO]",
-  "ÚJ: 2027-01-27 00:00 RO CSM Corona Brașov – SC [RO]",
-  "ÚJ: 2027-01-29 00:00 RO SC – ACSH Gheorgheni [RO]",
-  "ÚJ: 2027-01-31 00:00 RO ACSHC Fenestela 68 – SC [RO]"
+  "MÓDOSULT: 2027-01-04 00:00 RO SC – CSM Corona Brașov [RO] → 2027-01-04 18:30 RO SC – CSM Corona Brașov [RO]",
+  "MÓDOSULT: 2027-01-14 00:00 RO ACSH Gheorgheni – SC [RO] → 2027-01-14 18:30 RO ACSH Gheorgheni – SC [RO]",
+  "MÓDOSULT: 2027-01-27 00:00 RO CSM Corona Brașov – SC [RO] → 2027-01-27 18:30 RO CSM Corona Brașov – SC [RO]",
+  "MÓDOSULT: 2027-01-29 00:00 RO SC – ACSH Gheorgheni [RO] → 2027-01-29 18:30 RO SC – ACSH Gheorgheni [RO]",
+  "MÓDOSULT: 2027-01-31 00:00 RO ACSHC Fenestela 68 – SC [RO] → 2027-01-31 18:30 RO ACSHC Fenestela 68 – SC [RO]"
  ]
 }

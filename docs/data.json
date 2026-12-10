@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T06:59:59.322Z",
+ "generated": "2026-12-10T10:41:38.906Z",
  "sources": {
   "elSchedule": "https://www.jegkorongszovetseg.hu/ersteliga/mentrend",
   "elStandings": "https://www.jegkorongszovetseg.hu/ersteliga/tabella",
@@ -7,8 +7,8 @@
   "frhgChamp": "https://icehockey.ro/championship/49",
   "frhgSchedule": "https://icehockey.ro/schedule?sort1=game_date&sort2=game_time&order=asc&perPage=96&page=1"
  },
- "elUpdated": "2026-12-09T06:58:54.144Z",
- "elStandingsUpdated": "2026-12-09T06:59:20.195Z",
+ "elUpdated": "2026-12-10T10:40:04.170Z",
+ "elStandingsUpdated": "2026-12-10T10:36:16.011Z",
  "config": {
   "ntfyTopic": "merkozesek-sccs-2a0ed3ecadd2"
  },
@@ -940,14 +940,14 @@
   {
    "id": "CNM66",
    "comp": "CN",
-   "start": "2027-01-03T22:00:00.000Z",
+   "start": "2027-01-04T16:30:00.000Z",
    "day": "2027-01-04",
    "home": true,
    "opponent": "CSM Corona Brașov",
    "venue": "Patinoarul Vakar Lajos, M-Ciuc",
    "country": "RO",
-   "localTime": "00:00",
-   "roTime": "00:00",
+   "localTime": "18:30",
+   "roTime": "18:30",
    "result": null,
    "flags": [
     {
@@ -957,7 +957,7 @@
    "tv": false,
    "conflictDay": true,
    "flag": "red",
-   "seq": 0
+   "seq": 1
   },
   {
    "id": "EL141",
@@ -1016,14 +1016,14 @@
   {
    "id": "CNM69",
    "comp": "CN",
-   "start": "2027-01-13T22:00:00.000Z",
+   "start": "2027-01-14T16:30:00.000Z",
    "day": "2027-01-14",
    "home": false,
    "opponent": "ACSH Gheorgheni",
    "venue": "Patinoarul Remete Ice Arena",
    "country": "RO",
-   "localTime": "00:00",
-   "roTime": "00:00",
+   "localTime": "18:30",
+   "roTime": "18:30",
    "result": null,
    "flags": [
     {
@@ -1033,7 +1033,7 @@
    "tv": false,
    "conflictDay": true,
    "flag": "red",
-   "seq": 0
+   "seq": 1
   },
   {
    "id": "EL163",
@@ -1074,14 +1074,14 @@
   {
    "id": "CNM78",
    "comp": "CN",
-   "start": "2027-01-26T22:00:00.000Z",
+   "start": "2027-01-27T16:30:00.000Z",
    "day": "2027-01-27",
    "home": false,
    "opponent": "CSM Corona Brașov",
    "venue": "Patinoarul Olimpic Brasov",
    "country": "RO",
-   "localTime": "00:00",
-   "roTime": "00:00",
+   "localTime": "18:30",
+   "roTime": "18:30",
    "result": null,
    "flags": [
     {
@@ -1091,19 +1091,19 @@
    "tv": false,
    "conflictDay": true,
    "flag": "red",
-   "seq": 0
+   "seq": 1
   },
   {
    "id": "CNM81",
    "comp": "CN",
-   "start": "2027-01-28T22:00:00.000Z",
+   "start": "2027-01-29T16:30:00.000Z",
    "day": "2027-01-29",
    "home": true,
    "opponent": "ACSH Gheorgheni",
    "venue": "Patinoarul Vakar Lajos, M-Ciuc",
    "country": "RO",
-   "localTime": "00:00",
-   "roTime": "00:00",
+   "localTime": "18:30",
+   "roTime": "18:30",
    "result": null,
    "flags": [
     {
@@ -1113,19 +1113,19 @@
    "tv": false,
    "conflictDay": true,
    "flag": "red",
-   "seq": 0
+   "seq": 1
   },
   {
    "id": "CNM85",
    "comp": "CN",
-   "start": "2027-01-30T22:00:00.000Z",
+   "start": "2027-01-31T16:30:00.000Z",
    "day": "2027-01-31",
    "home": false,
    "opponent": "ACSHC Fenestela 68",
    "venue": "Patinoarul Deme Laszlo, Tg. Secuiesc",
    "country": "RO",
-   "localTime": "00:00",
-   "roTime": "00:00",
+   "localTime": "18:30",
+   "roTime": "18:30",
    "result": null,
    "flags": [
     {
@@ -1135,7 +1135,7 @@
    "tv": false,
    "conflictDay": true,
    "flag": "red",
-   "seq": 0
+   "seq": 1
   },
   {
    "id": "EL171",
