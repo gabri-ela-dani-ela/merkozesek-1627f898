@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T16:40:46.201Z",
+ "generated": "2026-12-19T20:03:49.695Z",
  "sources": {
   "elSchedule": "https://www.jegkorongszovetseg.hu/ersteliga/mentrend",
   "elStandings": "https://www.jegkorongszovetseg.hu/ersteliga/tabella",
@@ -7,8 +7,8 @@
   "frhgChamp": "https://icehockey.ro/championship/49",
   "frhgSchedule": "https://icehockey.ro/schedule?sort1=game_date&sort2=game_time&order=asc&perPage=96&page=1"
  },
- "elUpdated": "2026-12-19T16:39:44.457Z",
- "elStandingsUpdated": "2026-12-19T16:35:43.283Z",
+ "elUpdated": "2026-12-19T20:03:35.243Z",
+ "elStandingsUpdated": "2026-12-19T20:03:37.229Z",
  "config": {
   "ntfyTopic": "merkozesek-sccs-2a0ed3ecadd2"
  },
@@ -134,12 +134,12 @@
    "seq": 0
   },
   {
-   "id": "EL26+CNM8",
-   "comp": "CN+EL",
+   "id": "EL26",
+   "comp": "EL",
    "start": "2026-10-02T15:30:00.000Z",
    "day": "2026-10-02",
    "home": false,
-   "opponent": "Gyergyói HK (ACSH Gheorgheni)",
+   "opponent": "Gyergyói HK",
    "venue": "Remete Ice Arena",
    "country": "RO",
    "localTime": "18:30",
@@ -151,43 +151,11 @@
     "so": true,
     "outcome": "L"
    },
-   "flags": [
-    {
-     "c": "notInText"
-    }
-   ],
+   "flags": [],
    "tv": false,
-   "conflictDay": true,
-   "flag": "red",
-   "seq": 1
-  },
-  {
-   "id": "CNM11",
-   "comp": "CN",
-   "start": "2026-10-04T15:30:00.000Z",
-   "day": "2026-10-04",
-   "home": false,
-   "opponent": "CSA Steaua București",
-   "venue": "Patinoarul Doru Tureanu, Bucuresti",
-   "country": "RO",
-   "localTime": "18:30",
-   "roTime": "18:30",
-   "result": {
-    "h": 2,
-    "a": 3,
-    "ot": false,
-    "so": true,
-    "outcome": "W"
-   },
-   "flags": [
-    {
-     "c": "notInText"
-    }
-   ],
-   "tv": false,
-   "conflictDay": true,
-   "flag": "red",
-   "seq": 1
+   "conflictDay": false,
+   "flag": "green",
+   "seq": 0
   },
   {
    "id": "EL33",
@@ -267,18 +235,12 @@
    "start": "2026-10-13T15:30:00.000Z",
    "day": "2026-10-13",
    "home": true,
-   "opponent": "CSM Galați",
+   "opponent": "5 : 3",
    "venue": "Patinoarul Vakar Lajos, M-Ciuc",
    "country": "RO",
    "localTime": "18:30",
    "roTime": "18:30",
-   "result": {
-    "h": 5,
-    "a": 3,
-    "ot": false,
-    "so": false,
-    "outcome": "W"
-   },
+   "result": null,
    "flags": [
     {
      "c": "notInText"
@@ -287,15 +249,37 @@
    "tv": false,
    "conflictDay": true,
    "flag": "red",
-   "seq": 1
+   "seq": 2
   },
   {
-   "id": "EL44+CNM20",
-   "comp": "CN+EL",
+   "id": "CNM20",
+   "comp": "CN",
    "start": "2026-10-16T15:30:00.000Z",
    "day": "2026-10-16",
    "home": true,
-   "opponent": "Háromszéki Ágyúsok (ACSHC Fenestela 68)",
+   "opponent": "7 : 1",
+   "venue": "Patinoarul Vakar Lajos, M-Ciuc",
+   "country": "RO",
+   "localTime": "18:30",
+   "roTime": "18:30",
+   "result": null,
+   "flags": [
+    {
+     "c": "notInText"
+    }
+   ],
+   "tv": false,
+   "conflictDay": true,
+   "flag": "red",
+   "seq": 0
+  },
+  {
+   "id": "EL44",
+   "comp": "EL",
+   "start": "2026-10-16T15:30:00.000Z",
+   "day": "2026-10-16",
+   "home": true,
+   "opponent": "Háromszéki Ágyúsok",
    "venue": "Vákár Lajos Műjégpálya",
    "country": "RO",
    "localTime": "18:30",
@@ -307,43 +291,11 @@
     "so": false,
     "outcome": "W"
    },
-   "flags": [
-    {
-     "c": "notInText"
-    }
-   ],
+   "flags": [],
    "tv": false,
    "conflictDay": true,
    "flag": "red",
-   "seq": 1
-  },
-  {
-   "id": "CNM22",
-   "comp": "CN",
-   "start": "2026-10-17T15:30:00.000Z",
-   "day": "2026-10-17",
-   "home": false,
-   "opponent": "Sportul Studențesc",
-   "venue": "Patinoarul Doru Tureanu, Bucuresti",
-   "country": "RO",
-   "localTime": "18:30",
-   "roTime": "18:30",
-   "result": {
-    "h": 0,
-    "a": 15,
-    "ot": false,
-    "so": false,
-    "outcome": "W"
-   },
-   "flags": [
-    {
-     "c": "notInText"
-    }
-   ],
-   "tv": false,
-   "conflictDay": true,
-   "flag": "red",
-   "seq": 1
+   "seq": 0
   },
   {
    "id": "CNM27",
@@ -351,18 +303,12 @@
    "start": "2026-10-20T15:30:00.000Z",
    "day": "2026-10-20",
    "home": true,
-   "opponent": "ACS Sapientia U23",
+   "opponent": "6 : 0",
    "venue": "Patinoarul Vakar Lajos, M-Ciuc",
    "country": "RO",
    "localTime": "18:30",
    "roTime": "18:30",
-   "result": {
-    "h": 6,
-    "a": 0,
-    "ot": false,
-    "so": false,
-    "outcome": "W"
-   },
+   "result": null,
    "flags": [
     {
      "c": "notInText"
@@ -371,15 +317,15 @@
    "tv": false,
    "conflictDay": true,
    "flag": "red",
-   "seq": 1
+   "seq": 2
   },
   {
-   "id": "EL159+CNM29",
-   "comp": "CN+EL",
+   "id": "EL159",
+   "comp": "EL",
    "start": "2026-10-23T15:30:00.000Z",
    "day": "2026-10-23",
    "home": false,
-   "opponent": "Corona Brasov (CSM Corona Brașov)",
+   "opponent": "Corona Brasov",
    "venue": "Patinoarul Olimpic Brasov",
    "country": "RO",
    "localTime": "18:30",
@@ -391,23 +337,19 @@
     "so": false,
     "outcome": "L"
    },
-   "flags": [
-    {
-     "c": "notInText"
-    }
-   ],
+   "flags": [],
    "tv": false,
-   "conflictDay": true,
-   "flag": "red",
-   "seq": 1
+   "conflictDay": false,
+   "flag": "green",
+   "seq": 0
   },
   {
-   "id": "EL56+CNM32",
-   "comp": "CN+EL",
+   "id": "EL56",
+   "comp": "EL",
    "start": "2026-10-25T16:30:00.000Z",
    "day": "2026-10-25",
    "home": false,
-   "opponent": "Háromszéki Ágyúsok (ACSHC Fenestela 68)",
+   "opponent": "Háromszéki Ágyúsok",
    "venue": "Deme László Műjégpálya",
    "country": "RO",
    "localTime": "18:30",
@@ -419,15 +361,11 @@
     "so": false,
     "outcome": "W"
    },
-   "flags": [
-    {
-     "c": "notInText"
-    }
-   ],
+   "flags": [],
    "tv": false,
-   "conflictDay": true,
-   "flag": "red",
-   "seq": 1
+   "conflictDay": false,
+   "flag": "green",
+   "seq": 0
   },
   {
    "id": "EL58",
@@ -502,51 +440,17 @@
    "seq": 0
   },
   {
-   "id": "CNM37",
-   "comp": "CN",
-   "start": "2026-11-10T17:40:00.000Z",
-   "day": "2026-11-10",
-   "home": false,
-   "opponent": "ACS Sapientia U23",
-   "venue": "Patinoarul Carta",
-   "country": "RO",
-   "localTime": "19:40",
-   "roTime": "19:40",
-   "result": {
-    "h": 3,
-    "a": 8,
-    "ot": false,
-    "so": false,
-    "outcome": "W"
-   },
-   "flags": [
-    {
-     "c": "notInText"
-    }
-   ],
-   "tv": false,
-   "conflictDay": true,
-   "flag": "red",
-   "seq": 2
-  },
-  {
    "id": "CNM42",
    "comp": "CN",
    "start": "2026-11-13T16:30:00.000Z",
    "day": "2026-11-13",
    "home": true,
-   "opponent": "CSA Steaua București",
+   "opponent": "2 : 3",
    "venue": "Patinoarul Vakar Lajos, M-Ciuc",
    "country": "RO",
    "localTime": "18:30",
    "roTime": "18:30",
-   "result": {
-    "h": 2,
-    "a": 3,
-    "ot": false,
-    "so": false,
-    "outcome": "L"
-   },
+   "result": null,
    "flags": [
     {
      "c": "notInText"
@@ -555,7 +459,7 @@
    "tv": false,
    "conflictDay": true,
    "flag": "red",
-   "seq": 2
+   "seq": 3
   },
   {
    "id": "EL77",
@@ -582,12 +486,34 @@
    "seq": 0
   },
   {
-   "id": "EL72+CNM39",
-   "comp": "CN+EL",
+   "id": "CNM39",
+   "comp": "CN",
    "start": "2026-11-18T16:30:00.000Z",
    "day": "2026-11-18",
    "home": true,
-   "opponent": "Corona Brasov (CSM Corona Brașov)",
+   "opponent": "1 : 2",
+   "venue": "Patinoarul Vakar Lajos, M-Ciuc",
+   "country": "RO",
+   "localTime": "18:30",
+   "roTime": "18:30",
+   "result": null,
+   "flags": [
+    {
+     "c": "notInText"
+    }
+   ],
+   "tv": false,
+   "conflictDay": true,
+   "flag": "red",
+   "seq": 0
+  },
+  {
+   "id": "EL72",
+   "comp": "EL",
+   "start": "2026-11-18T16:30:00.000Z",
+   "day": "2026-11-18",
+   "home": true,
+   "opponent": "Corona Brasov",
    "venue": "Vákár Lajos Műjégpálya",
    "country": "RO",
    "localTime": "18:30",
@@ -599,6 +525,24 @@
     "so": false,
     "outcome": "L"
    },
+   "flags": [],
+   "tv": false,
+   "conflictDay": true,
+   "flag": "red",
+   "seq": 0
+  },
+  {
+   "id": "CNM45",
+   "comp": "CN",
+   "start": "2026-11-20T16:30:00.000Z",
+   "day": "2026-11-20",
+   "home": true,
+   "opponent": "22 : 0",
+   "venue": "Patinoarul Vakar Lajos, M-Ciuc",
+   "country": "RO",
+   "localTime": "18:30",
+   "roTime": "18:30",
+   "result": null,
    "flags": [
     {
      "c": "notInText"
@@ -608,34 +552,6 @@
    "conflictDay": true,
    "flag": "red",
    "seq": 2
-  },
-  {
-   "id": "CNM45",
-   "comp": "CN",
-   "start": "2026-11-20T16:30:00.000Z",
-   "day": "2026-11-20",
-   "home": true,
-   "opponent": "Sportul Studențesc",
-   "venue": "Patinoarul Vakar Lajos, M-Ciuc",
-   "country": "RO",
-   "localTime": "18:30",
-   "roTime": "18:30",
-   "result": {
-    "h": 22,
-    "a": 0,
-    "ot": false,
-    "so": false,
-    "outcome": "W"
-   },
-   "flags": [
-    {
-     "c": "notInText"
-    }
-   ],
-   "tv": false,
-   "conflictDay": true,
-   "flag": "red",
-   "seq": 1
   },
   {
    "id": "EL86",
@@ -734,12 +650,34 @@
    "seq": 0
   },
   {
-   "id": "EL103+CNM52",
-   "comp": "CN+EL",
+   "id": "CNM52",
+   "comp": "CN",
    "start": "2026-12-04T16:30:00.000Z",
    "day": "2026-12-04",
    "home": true,
-   "opponent": "Gyergyói HK (ACSH Gheorgheni)",
+   "opponent": "3 : 0",
+   "venue": "Patinoarul Vakar Lajos, M-Ciuc",
+   "country": "RO",
+   "localTime": "18:30",
+   "roTime": "18:30",
+   "result": null,
+   "flags": [
+    {
+     "c": "notInText"
+    }
+   ],
+   "tv": false,
+   "conflictDay": true,
+   "flag": "red",
+   "seq": 0
+  },
+  {
+   "id": "EL103",
+   "comp": "EL",
+   "start": "2026-12-04T16:30:00.000Z",
+   "day": "2026-12-04",
+   "home": true,
+   "opponent": "Gyergyói HK",
    "venue": "Vákár Lajos Műjégpálya",
    "country": "RO",
    "localTime": "18:30",
@@ -751,6 +689,24 @@
     "so": false,
     "outcome": "W"
    },
+   "flags": [],
+   "tv": false,
+   "conflictDay": true,
+   "flag": "red",
+   "seq": 0
+  },
+  {
+   "id": "CNM59",
+   "comp": "CN",
+   "start": "2026-12-15T16:30:00.000Z",
+   "day": "2026-12-15",
+   "home": true,
+   "opponent": "2 : 3",
+   "venue": "Patinoarul Vakar Lajos, M-Ciuc",
+   "country": "RO",
+   "localTime": "18:30",
+   "roTime": "18:30",
+   "result": null,
    "flags": [
     {
      "c": "notInText"
@@ -760,62 +716,6 @@
    "conflictDay": true,
    "flag": "red",
    "seq": 1
-  },
-  {
-   "id": "CNM56",
-   "comp": "CN",
-   "start": "2026-12-06T15:30:00.000Z",
-   "day": "2026-12-06",
-   "home": false,
-   "opponent": "CSM Galați",
-   "venue": "Patinoarul Galati",
-   "country": "RO",
-   "localTime": "17:30",
-   "roTime": "17:30",
-   "result": {
-    "h": 0,
-    "a": 2,
-    "ot": false,
-    "so": false,
-    "outcome": "W"
-   },
-   "flags": [
-    {
-     "c": "notInText"
-    }
-   ],
-   "tv": false,
-   "conflictDay": true,
-   "flag": "red",
-   "seq": 2
-  },
-  {
-   "id": "CNM59",
-   "comp": "CN",
-   "start": "2026-12-15T16:30:00.000Z",
-   "day": "2026-12-15",
-   "home": true,
-   "opponent": "ACSHC Fenestela 68",
-   "venue": "Patinoarul Vakar Lajos, M-Ciuc",
-   "country": "RO",
-   "localTime": "18:30",
-   "roTime": "18:30",
-   "result": {
-    "h": 2,
-    "a": 3,
-    "ot": false,
-    "so": false,
-    "outcome": "L"
-   },
-   "flags": [
-    {
-     "c": "notInText"
-    }
-   ],
-   "tv": false,
-   "conflictDay": true,
-   "flag": "red",
-   "seq": 0
   },
   {
    "id": "EL107",
@@ -961,7 +861,7 @@
    "start": "2027-01-04T16:30:00.000Z",
    "day": "2027-01-04",
    "home": true,
-   "opponent": "CSM Corona Brașov",
+   "opponent": "VS",
    "venue": "Patinoarul Vakar Lajos, M-Ciuc",
    "country": "RO",
    "localTime": "18:30",
@@ -975,7 +875,7 @@
    "tv": false,
    "conflictDay": true,
    "flag": "red",
-   "seq": 1
+   "seq": 2
   },
   {
    "id": "EL141",
@@ -1032,28 +932,6 @@
    "seq": 0
   },
   {
-   "id": "CNM69",
-   "comp": "CN",
-   "start": "2027-01-14T16:30:00.000Z",
-   "day": "2027-01-14",
-   "home": false,
-   "opponent": "ACSH Gheorgheni",
-   "venue": "Patinoarul Remete Ice Arena",
-   "country": "RO",
-   "localTime": "18:30",
-   "roTime": "18:30",
-   "result": null,
-   "flags": [
-    {
-     "c": "notInText"
-    }
-   ],
-   "tv": false,
-   "conflictDay": true,
-   "flag": "red",
-   "seq": 1
-  },
-  {
    "id": "EL163",
    "comp": "EL",
    "start": "2027-01-22T17:30:00.000Z",
@@ -1090,34 +968,12 @@
    "seq": 0
   },
   {
-   "id": "CNM78",
-   "comp": "CN",
-   "start": "2027-01-27T16:30:00.000Z",
-   "day": "2027-01-27",
-   "home": false,
-   "opponent": "CSM Corona Brașov",
-   "venue": "Patinoarul Olimpic Brasov",
-   "country": "RO",
-   "localTime": "18:30",
-   "roTime": "18:30",
-   "result": null,
-   "flags": [
-    {
-     "c": "notInText"
-    }
-   ],
-   "tv": false,
-   "conflictDay": true,
-   "flag": "red",
-   "seq": 1
-  },
-  {
    "id": "CNM81",
    "comp": "CN",
    "start": "2027-01-29T16:30:00.000Z",
    "day": "2027-01-29",
    "home": true,
-   "opponent": "ACSH Gheorgheni",
+   "opponent": "VS",
    "venue": "Patinoarul Vakar Lajos, M-Ciuc",
    "country": "RO",
    "localTime": "18:30",
@@ -1131,29 +987,7 @@
    "tv": false,
    "conflictDay": true,
    "flag": "red",
-   "seq": 1
-  },
-  {
-   "id": "CNM85",
-   "comp": "CN",
-   "start": "2027-01-31T16:30:00.000Z",
-   "day": "2027-01-31",
-   "home": false,
-   "opponent": "ACSHC Fenestela 68",
-   "venue": "Patinoarul Deme Laszlo, Tg. Secuiesc",
-   "country": "RO",
-   "localTime": "18:30",
-   "roTime": "18:30",
-   "result": null,
-   "flags": [
-    {
-     "c": "notInText"
-    }
-   ],
-   "tv": false,
-   "conflictDay": true,
-   "flag": "red",
-   "seq": 1
+   "seq": 2
   },
   {
    "id": "EL171",
@@ -1248,6 +1082,19 @@
    },
    {
     "pos": 5,
+    "team": "Budapest Jégkorong Akadémia HC",
+    "sc": false,
+    "gp": 25,
+    "w": 11,
+    "otw": 4,
+    "otl": 1,
+    "l": 9,
+    "gf": 92,
+    "ga": 80,
+    "pts": 42
+   },
+   {
+    "pos": 6,
     "team": "Gyergyói Hoki Klub",
     "sc": false,
     "gp": 23,
@@ -1258,19 +1105,6 @@
     "gf": 68,
     "ga": 54,
     "pts": 40
-   },
-   {
-    "pos": 6,
-    "team": "Budapest Jégkorong Akadémia HC",
-    "sc": false,
-    "gp": 24,
-    "w": 10,
-    "otw": 4,
-    "otl": 1,
-    "l": 9,
-    "gf": 87,
-    "ga": 78,
-    "pts": 39
    },
    {
     "pos": 7,
@@ -1289,13 +1123,13 @@
     "pos": 8,
     "team": "Háromszéki Ágyúsok",
     "sc": false,
-    "gp": 22,
+    "gp": 23,
     "w": 5,
     "otw": 3,
     "otl": 2,
-    "l": 12,
-    "gf": 61,
-    "ga": 79,
+    "l": 13,
+    "gf": 63,
+    "ga": 84,
     "pts": 23
    },
    {
@@ -1434,6 +1268,114 @@
  },
  "resolved": [
   {
+   "day": "2026-10-02",
+   "at": "2026-12-19T20:03:49.695Z",
+   "was": [
+    {
+     "id": "EL26+CNM8",
+     "comp": "CN+EL",
+     "home": false,
+     "opponent": "Gyergyói HK (ACSH Gheorgheni)",
+     "roTime": "18:30",
+     "flags": [
+      {
+       "c": "notInText"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": "2026-10-04",
+   "at": "2026-12-19T20:03:49.695Z",
+   "was": [
+    {
+     "id": "CNM11",
+     "comp": "CN",
+     "home": false,
+     "opponent": "CSA Steaua București",
+     "roTime": "18:30",
+     "flags": [
+      {
+       "c": "notInText"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": "2026-10-17",
+   "at": "2026-12-19T20:03:49.695Z",
+   "was": [
+    {
+     "id": "CNM22",
+     "comp": "CN",
+     "home": false,
+     "opponent": "Sportul Studențesc",
+     "roTime": "18:30",
+     "flags": [
+      {
+       "c": "notInText"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": "2026-10-23",
+   "at": "2026-12-19T20:03:49.695Z",
+   "was": [
+    {
+     "id": "EL159+CNM29",
+     "comp": "CN+EL",
+     "home": false,
+     "opponent": "Corona Brasov (CSM Corona Brașov)",
+     "roTime": "18:30",
+     "flags": [
+      {
+       "c": "notInText"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": "2026-10-25",
+   "at": "2026-12-19T20:03:49.695Z",
+   "was": [
+    {
+     "id": "EL56+CNM32",
+     "comp": "CN+EL",
+     "home": false,
+     "opponent": "Háromszéki Ágyúsok (ACSHC Fenestela 68)",
+     "roTime": "18:30",
+     "flags": [
+      {
+       "c": "notInText"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": "2026-11-10",
+   "at": "2026-12-19T20:03:49.695Z",
+   "was": [
+    {
+     "id": "CNM37",
+     "comp": "CN",
+     "home": false,
+     "opponent": "ACS Sapientia U23",
+     "roTime": "19:40",
+     "flags": [
+      {
+       "c": "notInText"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "day": "2026-11-17",
    "at": "2026-11-09T17:52:41.006Z",
    "was": [
@@ -1450,6 +1392,78 @@
       },
       {
        "c": "noTime"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": "2026-12-06",
+   "at": "2026-12-19T20:03:49.695Z",
+   "was": [
+    {
+     "id": "CNM56",
+     "comp": "CN",
+     "home": false,
+     "opponent": "CSM Galați",
+     "roTime": "17:30",
+     "flags": [
+      {
+       "c": "notInText"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": "2027-01-14",
+   "at": "2026-12-19T20:03:49.695Z",
+   "was": [
+    {
+     "id": "CNM69",
+     "comp": "CN",
+     "home": false,
+     "opponent": "ACSH Gheorgheni",
+     "roTime": "18:30",
+     "flags": [
+      {
+       "c": "notInText"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": "2027-01-27",
+   "at": "2026-12-19T20:03:49.695Z",
+   "was": [
+    {
+     "id": "CNM78",
+     "comp": "CN",
+     "home": false,
+     "opponent": "CSM Corona Brașov",
+     "roTime": "18:30",
+     "flags": [
+      {
+       "c": "notInText"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": "2027-01-31",
+   "at": "2026-12-19T20:03:49.695Z",
+   "was": [
+    {
+     "id": "CNM85",
+     "comp": "CN",
+     "home": false,
+     "opponent": "ACSHC Fenestela 68",
+     "roTime": "18:30",
+     "flags": [
+      {
+       "c": "notInText"
       }
      ]
     }
