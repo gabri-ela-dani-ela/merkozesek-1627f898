@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T08:37:38.096Z",
+ "generated": "2026-12-20T15:06:11.460Z",
  "sources": {
   "elSchedule": "https://www.jegkorongszovetseg.hu/ersteliga/mentrend",
   "elStandings": "https://www.jegkorongszovetseg.hu/ersteliga/tabella",
@@ -7,8 +7,8 @@
   "frhgChamp": "https://icehockey.ro/championship/49",
   "frhgSchedule": "https://icehockey.ro/schedule?sort1=game_date&sort2=game_time&order=asc&perPage=96&page=1"
  },
- "elUpdated": "2026-12-20T08:37:20.713Z",
- "elStandingsUpdated": "2026-12-20T08:36:57.132Z",
+ "elUpdated": "2026-12-20T15:05:12.668Z",
+ "elStandingsUpdated": "2026-12-20T15:03:00.303Z",
  "config": {
   "ntfyTopic": "merkozesek-sccs-2a0ed3ecadd2"
  },
@@ -1049,10 +1049,10 @@
     "w": 14,
     "otw": 1,
     "otl": 3,
-    "l": 6,
+    "l": 5,
     "gf": 88,
     "ga": 58,
-    "pts": 47
+    "pts": 48
    },
    {
     "pos": 3,
@@ -1098,13 +1098,13 @@
     "team": "Gyergyói Hoki Klub",
     "sc": false,
     "gp": 23,
-    "w": 11,
+    "w": 10,
     "otw": 2,
     "otl": 3,
     "l": 7,
     "gf": 68,
     "ga": 54,
-    "pts": 40
+    "pts": 38
    },
    {
     "pos": 7,
