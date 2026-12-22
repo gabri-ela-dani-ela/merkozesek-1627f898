@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T15:37:55.767Z",
+ "generated": "2026-12-22T21:16:13.988Z",
  "sources": {
   "elSchedule": "https://www.jegkorongszovetseg.hu/ersteliga/mentrend",
   "elStandings": "https://www.jegkorongszovetseg.hu/ersteliga/tabella",
@@ -7,8 +7,8 @@
   "frhgChamp": "https://icehockey.ro/championship/49",
   "frhgSchedule": "https://icehockey.ro/schedule?sort1=game_date&sort2=game_time&order=asc&perPage=96&page=1"
  },
- "elUpdated": "2026-12-22T15:36:57.968Z",
- "elStandingsUpdated": "2026-12-22T15:36:45.957Z",
+ "elUpdated": "2026-12-22T21:15:54.492Z",
+ "elStandingsUpdated": "2026-12-22T21:15:57.373Z",
  "config": {
   "ntfyTopic": "merkozesek-sccs-2a0ed3ecadd2"
  },
@@ -1103,14 +1103,14 @@
     "pos": 6,
     "team": "Budapest Jégkorong Akadémia HC",
     "sc": false,
-    "gp": 25,
-    "w": 11,
+    "gp": 24,
+    "w": 10,
     "otw": 4,
     "otl": 1,
     "l": 9,
-    "gf": 92,
-    "ga": 80,
-    "pts": 42
+    "gf": 87,
+    "ga": 78,
+    "pts": 39
    },
    {
     "pos": 7,
@@ -1129,13 +1129,13 @@
     "pos": 8,
     "team": "Háromszéki Ágyúsok",
     "sc": false,
-    "gp": 23,
+    "gp": 22,
     "w": 5,
     "otw": 3,
     "otl": 2,
-    "l": 13,
-    "gf": 63,
-    "ga": 84,
+    "l": 12,
+    "gf": 61,
+    "ga": 79,
     "pts": 23
    },
    {
