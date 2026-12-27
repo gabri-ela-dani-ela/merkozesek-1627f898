@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T19:35:16.705Z",
+ "generated": "2026-12-27T09:54:55.397Z",
  "sources": {
   "elSchedule": "https://www.jegkorongszovetseg.hu/ersteliga/mentrend",
   "elStandings": "https://www.jegkorongszovetseg.hu/ersteliga/tabella",
@@ -7,8 +7,8 @@
   "frhgChamp": "https://icehockey.ro/championship/49",
   "frhgSchedule": "https://icehockey.ro/schedule?sort1=game_date&sort2=game_time&order=asc&perPage=96&page=1"
  },
- "elUpdated": "2026-12-26T19:34:16.172Z",
- "elStandingsUpdated": "2026-12-26T19:34:34.091Z",
+ "elUpdated": "2026-12-27T09:54:34.840Z",
+ "elStandingsUpdated": "2026-12-27T09:54:27.629Z",
  "config": {
   "ntfyTopic": "merkozesek-sccs-2a0ed3ecadd2"
  },
@@ -1057,14 +1057,14 @@
     "pos": 2,
     "team": "DEAC",
     "sc": false,
-    "gp": 25,
-    "w": 14,
+    "gp": 26,
+    "w": 15,
     "otw": 2,
     "otl": 3,
     "l": 6,
-    "gf": 95,
-    "ga": 65,
-    "pts": 49
+    "gf": 99,
+    "ga": 66,
+    "pts": 52
    },
    {
     "pos": 3,
@@ -1083,14 +1083,14 @@
     "pos": 4,
     "team": "Sport Club Csíkszereda",
     "sc": true,
-    "gp": 25,
-    "w": 11,
+    "gp": 26,
+    "w": 12,
     "otw": 3,
     "otl": 4,
     "l": 7,
-    "gf": 82,
-    "ga": 74,
-    "pts": 43
+    "gf": 88,
+    "ga": 77,
+    "pts": 46
    },
    {
     "pos": 5,
@@ -1107,19 +1107,6 @@
    },
    {
     "pos": 6,
-    "team": "Budapest Jégkorong Akadémia HC",
-    "sc": false,
-    "gp": 24,
-    "w": 11,
-    "otw": 4,
-    "otl": 1,
-    "l": 8,
-    "gf": 89,
-    "ga": 74,
-    "pts": 42
-   },
-   {
-    "pos": 7,
     "team": "UTE",
     "sc": false,
     "gp": 23,
@@ -1132,16 +1119,29 @@
     "pts": 40
    },
    {
+    "pos": 7,
+    "team": "Budapest Jégkorong Akadémia HC",
+    "sc": false,
+    "gp": 25,
+    "w": 10,
+    "otw": 4,
+    "otl": 1,
+    "l": 10,
+    "gf": 88,
+    "ga": 82,
+    "pts": 39
+   },
+   {
     "pos": 8,
     "team": "Háromszéki Ágyúsok",
     "sc": false,
-    "gp": 24,
+    "gp": 23,
     "w": 6,
     "otw": 3,
     "otl": 2,
-    "l": 13,
-    "gf": 68,
-    "ga": 87,
+    "l": 12,
+    "gf": 66,
+    "ga": 82,
     "pts": 26
    },
    {
