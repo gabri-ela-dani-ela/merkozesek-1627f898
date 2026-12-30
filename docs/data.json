@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T07:01:37.122Z",
+ "generated": "2026-12-30T15:28:27.534Z",
  "sources": {
   "elSchedule": "https://www.jegkorongszovetseg.hu/ersteliga/mentrend",
   "elStandings": "https://www.jegkorongszovetseg.hu/ersteliga/tabella",
@@ -7,8 +7,8 @@
   "frhgChamp": "https://icehockey.ro/championship/49",
   "frhgSchedule": "https://icehockey.ro/schedule?sort1=game_date&sort2=game_time&order=asc&perPage=96&page=1"
  },
- "elUpdated": "2026-12-30T07:00:19.112Z",
- "elStandingsUpdated": "2026-12-30T06:59:00.132Z",
+ "elUpdated": "2026-12-30T15:27:31.506Z",
+ "elStandingsUpdated": "2026-12-30T15:24:42.377Z",
  "config": {
   "ntfyTopic": "merkozesek-sccs-2a0ed3ecadd2"
  },
